@@ -2,7 +2,7 @@
   "meta": {
     "source": "arctracker.io",
     "sourceUrl": "https://arctracker.io",
-    "dataUpdatedAt": "2026-11-10"
+    "dataUpdatedAt": "2026-11-20"
   },
   "items": [
     {
@@ -164,6 +164,13 @@
         }
       ],
       "projectsRequiredFor": [
+        {
+          "projectId": "flickering_flames_project",
+          "projectName": "Flickering Flames",
+          "phase": 2,
+          "phaseName": "Lights and Tableware",
+          "quantity": 5
+        },
         {
           "projectId": "sheltered_retreat_project",
           "projectName": "Sheltered Retreat",
@@ -2661,6 +2668,15 @@
           "quantity": 1
         }
       ],
+      "projectsRequiredFor": [
+        {
+          "projectId": "flickering_flames_project",
+          "projectName": "Flickering Flames",
+          "phase": 1,
+          "phaseName": "Banquet Basics",
+          "quantity": 10
+        }
+      ],
       "researchRequiredFor": [
         {
           "researchId": "surge_coil_blueprint",
@@ -3118,7 +3134,16 @@
       "rarity": "Common",
       "value": 1000,
       "weightKg": 0.2,
-      "stackSize": 15
+      "stackSize": 15,
+      "projectsRequiredFor": [
+        {
+          "projectId": "the_guests_have_arrived_project",
+          "projectName": "The Guests Have Arrived",
+          "phase": 1,
+          "phaseName": "Presents",
+          "quantity": 2
+        }
+      ]
     },
     {
       "id": "blue_gate_cellar_key",
@@ -3680,6 +3705,15 @@
           "level": 3,
           "outpostRooms": 3,
           "quantity": 6
+        }
+      ],
+      "projectsRequiredFor": [
+        {
+          "projectId": "the_guests_have_arrived_project",
+          "projectName": "The Guests Have Arrived",
+          "phase": 1,
+          "phaseName": "Presents",
+          "quantity": 2
         }
       ],
       "researchRequiredFor": [
@@ -4343,6 +4377,36 @@
       "recyclesInto": {
         "assorted_seeds": 2
       },
+      "projectsRequiredFor": [
+        {
+          "projectId": "flickering_flames_project",
+          "projectName": "Flickering Flames",
+          "phase": 1,
+          "phaseName": "Banquet Basics",
+          "quantity": 5
+        },
+        {
+          "projectId": "flickering_flames_project",
+          "projectName": "Flickering Flames",
+          "phase": 2,
+          "phaseName": "Lights and Tableware",
+          "quantity": 10
+        },
+        {
+          "projectId": "the_guests_have_arrived_project",
+          "projectName": "The Guests Have Arrived",
+          "phase": 1,
+          "phaseName": "Presents",
+          "quantity": 15
+        },
+        {
+          "projectId": "the_guests_have_arrived_project",
+          "projectName": "The Guests Have Arrived",
+          "phase": 2,
+          "phaseName": "Food",
+          "quantity": 15
+        }
+      ],
       "researchRequiredFor": [
         {
           "researchId": "holly_bush_design",
@@ -6334,6 +6398,15 @@
           "quantity": 5
         }
       ],
+      "projectsRequiredFor": [
+        {
+          "projectId": "flickering_flames_project",
+          "projectName": "Flickering Flames",
+          "phase": 1,
+          "phaseName": "Banquet Basics",
+          "quantity": 10
+        }
+      ],
       "researchRequiredFor": [
         {
           "researchId": "crash_mat_blueprint",
@@ -6917,7 +6990,16 @@
       "rarity": "Common",
       "value": 1000,
       "weightKg": 0.1,
-      "stackSize": 15
+      "stackSize": 15,
+      "projectsRequiredFor": [
+        {
+          "projectId": "the_guests_have_arrived_project",
+          "projectName": "The Guests Have Arrived",
+          "phase": 2,
+          "phaseName": "Food",
+          "quantity": 2
+        }
+      ]
     },
     {
       "id": "expired_respirator",
@@ -7455,7 +7537,16 @@
       "rarity": "Epic",
       "value": 7000,
       "weightKg": 0.5,
-      "stackSize": 3
+      "stackSize": 3,
+      "projectsRequiredFor": [
+        {
+          "projectId": "the_guests_have_arrived_project",
+          "projectName": "The Guests Have Arrived",
+          "phase": 2,
+          "phaseName": "Food",
+          "quantity": 2
+        }
+      ]
     },
     {
       "id": "ferro_i",
@@ -7749,6 +7840,15 @@
           "questOrder": 18,
           "mapNames": [],
           "quantity": 1
+        }
+      ],
+      "projectsRequiredFor": [
+        {
+          "projectId": "flickering_flames_project",
+          "projectName": "Flickering Flames",
+          "phase": 2,
+          "phaseName": "Lights and Tableware",
+          "quantity": 5
         }
       ],
       "researchRequiredFor": [
@@ -8404,6 +8504,15 @@
         "electrical_components": 1
       },
       "phasedOut": true
+    },
+    {
+      "id": "golden_olive",
+      "name": "Golden Olive",
+      "imageFilename": "v2/golden_olive.png",
+      "type": "Stencil",
+      "rarity": "Uncommon",
+      "value": 5000,
+      "stackSize": 1
     },
     {
       "id": "grappling_hook",
@@ -9997,7 +10106,16 @@
       "stackSize": 3,
       "recyclesInto": {
         "durable_cloth": 2
-      }
+      },
+      "projectsRequiredFor": [
+        {
+          "projectId": "the_guests_have_arrived_project",
+          "projectName": "The Guests Have Arrived",
+          "phase": 1,
+          "phaseName": "Presents",
+          "quantity": 2
+        }
+      ]
     },
     {
       "id": "ion_sputter",
@@ -11456,6 +11574,15 @@
           "quantity": 1
         }
       ]
+    },
+    {
+      "id": "malocchio",
+      "name": "Malocchio",
+      "imageFilename": "v2/malocchio.png",
+      "type": "Stencil",
+      "rarity": "Epic",
+      "value": 5000,
+      "stackSize": 1
     },
     {
       "id": "marano_market_business_card",
@@ -13360,6 +13487,13 @@
         }
       ],
       "projectsRequiredFor": [
+        {
+          "projectId": "flickering_flames_project",
+          "projectName": "Flickering Flames",
+          "phase": 1,
+          "phaseName": "Banquet Basics",
+          "quantity": 5
+        },
         {
           "projectId": "trophy_display_project",
           "projectName": "Trophy Display",
@@ -16518,7 +16652,16 @@
       "rarity": "Rare",
       "value": 3000,
       "weightKg": 0.3,
-      "stackSize": 3
+      "stackSize": 3,
+      "projectsRequiredFor": [
+        {
+          "projectId": "flickering_flames_project",
+          "projectName": "Flickering Flames",
+          "phase": 2,
+          "phaseName": "Lights and Tableware",
+          "quantity": 2
+        }
+      ]
     },
     {
       "id": "simple_gun_parts",
@@ -18024,6 +18167,15 @@
       "stackSize": 1
     },
     {
+      "id": "sundog",
+      "name": "Sundog",
+      "imageFilename": "v2/sundog.png",
+      "type": "Stencil",
+      "rarity": "Legendary",
+      "value": 5000,
+      "stackSize": 1
+    },
+    {
       "id": "surge_coil",
       "name": "Surge Coil",
       "imageFilename": "v2/surge_coil.png",
@@ -18462,6 +18614,15 @@
       "recyclesInto": {
         "fabric": 11
       }
+    },
+    {
+      "id": "taurus",
+      "name": "Taurus",
+      "imageFilename": "v2/taurus.png",
+      "type": "Stencil",
+      "rarity": "Epic",
+      "value": 5000,
+      "stackSize": 1
     },
     {
       "id": "telemetry_transceiver",
@@ -19284,6 +19445,15 @@
         "advanced_electrical_components": 1,
         "arc_circuitry": 2
       },
+      "projectsRequiredFor": [
+        {
+          "projectId": "the_guests_have_arrived_project",
+          "projectName": "The Guests Have Arrived",
+          "phase": 2,
+          "phaseName": "Food",
+          "quantity": 2
+        }
+      ],
       "researchRequiredFor": [
         {
           "researchId": "trigger_reset_systems",
