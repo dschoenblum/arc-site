@@ -12415,7 +12415,10 @@
       "imageFilename": "v2/offering_display_table.png",
       "type": "Outpost Furniture",
       "rarity": "Legendary",
-      "stackSize": 1
+      "stackSize": 1,
+      "recyclesInto": {
+        "metal_parts": 10
+      }
     },
     {
       "id": "offering_display_table_design",
